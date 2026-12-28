@@ -1,0 +1,56 @@
+
+
+(.venv) techgrow@Vikass-Air learner % python mp2_rag.py validate
+
+  Validating 2 questions from predefined_questions.jsonl…
+
+1 vectors of 1536 dims each
+First 5 dims of vector 1: [0.00354766845703125, 0.0160675048828125, -0.061920166015625, 0.0284881591796875, -0.039306640625]
+  ✓ q1_red_headed_league_assistant
+      Q: Who was the assistant working at Jabez Wilson's pawnshop, and what was his real identity?
+      Cited: 01_red_headed_league.txt
+      Expected: 01_red_headed_league.txt
+      Facts matched: 1/5
+      Latency: 2131.4191818237305ms
+
+1 vectors of 1536 dims each
+First 5 dims of vector 1: [0.01222991943359375, 0.0199432373046875, -0.0284423828125, -0.0055084228515625, -0.0323486328125]
+  ✓ q2_speckled_band_murder_weapon
+      Q: What killed Julia Stoner at Stoke Moran, and how was the method discovered?
+      Cited: 02_speckled_band.txt
+      Expected: 02_speckled_band.txt
+      Facts matched: 4/6
+      Latency: 2492.49005317688ms
+
+  Source-match: 2/2
+
+  Validating 3 questions from learner_questions.jsonl…
+
+1 vectors of 1536 dims each
+First 5 dims of vector 1: [-0.031280517578125, -0.0135498046875, -0.049713134765625, 0.03997802734375, -0.004367828369140625]
+  ✓ q3_red_headed_league_plot
+      Q: Why was Wilson offered such an unusual job, and what clues helped Holmes realize it was part of a plan to rob the bank next door?
+      Cited: 01_red_headed_league.txt
+      Expected: 01_red_headed_league.txt
+      Facts matched: 0/3
+      Latency: 2708.682060241699ms
+
+1 vectors of 1536 dims each
+First 5 dims of vector 1: [-0.032470703125, 0.0016012191772460938, -0.0255584716796875, 0.01025390625, 0.003986358642578125]
+  ✓ q4_speckled_band_murder
+      Q: What did Holmes work out had happened to Julia, and what did Roylott stand to gain from her death?
+      Cited: 02_speckled_band.txt
+      Expected: 02_speckled_band.txt
+      Facts matched: 1/3
+      Latency: 2046.4529991149902ms
+
+1 vectors of 1536 dims each
+First 5 dims of vector 1: [0.012481689453125, 0.029022216796875, -0.01136016845703125, -0.004024505615234375, 0.0157012939453125]
+  ✓ q5_engineers_thumb_counterfeiting
+      Q: Hatherley thought he was checking a press used for clay. What was really going on at the house, and why did Stark turn against him?
+      Cited: 04_engineers_thumb.txt
+      Expected: 04_engineers_thumb.txt
+      Facts matched: 1/3
+      Latency: 2563.4124279022217ms
+
+  Source-match: 3/3
